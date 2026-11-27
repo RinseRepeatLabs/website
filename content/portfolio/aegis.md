@@ -13,8 +13,8 @@ client: "Rinse Repeat Labs (in-house product)"
 image: "/images/aegis.png"
 webUrl: "https://imcmurray.github.io/Aegis/"
 githubUrl: "https://github.com/imcmurray/Aegis"
-freenetUrl: "http://127.0.0.1:7509/v1/contract/web/86cTTb4sgKuHLoWfnPkQ3dgGzbeF3xb9YMFcQLXpcXZf/"
-freenetKey: "86cTTb4sgKuHLoWfnPkQ3dgGzbeF3xb9YMFcQLXpcXZf"
+freenetUrl: "http://127.0.0.1:7509/v1/contract/web/CUzRTmveVzsTxBbpRbeTmrLr3q8HLpRSHQ8vSa2o3XDd/"
+freenetKey: "CUzRTmveVzsTxBbpRbeTmrLr3q8HLpRSHQ8vSa2o3XDd"
 ---
 
 ## Overview
