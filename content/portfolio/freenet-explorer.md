@@ -11,7 +11,7 @@ year: "2026"
 timeline: "Live"
 client: "Rinse Repeat Labs (in-house product)"
 image: "/images/freenet-explorer.png"
-freenetUrl: "http://127.0.0.1:7509/v1/contract/web/AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a/"
+freenetUrl: "https://freenet.org/open#AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a/"
 freenetKey: "AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a"
 ---
 
@@ -47,5 +47,5 @@ It binds to 127.0.0.1 only, with no server, account or telemetry. Content from s
 
 ## Where to Find It
 
-- **On Freenet:** [Freenet Explorer on Freenet](http://127.0.0.1:7509/v1/contract/web/AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a/) (opens through your own Freenet node; contract key `AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a`)
+- **On Freenet:** [Freenet Explorer on Freenet](https://freenet.org/open#AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a/) (opens in your own Freenet node, or in your browser through try.freenet.org if you don't run one; contract key `AzsnFRuJEz6ZkuMvxYRioxnsYPu5iciQ33yYa7Dvuc1a`)
 - **Get Freenet:** [freenet.org](https://freenet.org)
