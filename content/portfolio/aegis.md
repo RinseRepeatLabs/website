@@ -3,7 +3,7 @@ title: "Aegis"
 headline: "A password vault that lives in your browser."
 tagline: "A password vault that runs in the browser, offline on this device, with no install and no account."
 description: "Aegis is a password vault that runs in the browser. It works offline on this device with no install and no account, and keeps device linking, Freenet access and sync strictly opt-in."
-platforms: ["Web"]
+platforms: ["Web", "Freenet"]
 tech: ["Rust", "WebAssembly", "TypeScript", "IndexedDB", "Argon2id", "XChaCha20-Poly1305", "ML-DSA-65", "ML-KEM-768"]
 featured: true
 weight: 6
@@ -13,6 +13,8 @@ client: "Rinse Repeat Labs (in-house product)"
 image: "/images/aegis.png"
 webUrl: "https://imcmurray.github.io/Aegis/"
 githubUrl: "https://github.com/imcmurray/Aegis"
+freenetUrl: "http://127.0.0.1:7509/v1/contract/web/86cTTb4sgKuHLoWfnPkQ3dgGzbeF3xb9YMFcQLXpcXZf/"
+freenetKey: "86cTTb4sgKuHLoWfnPkQ3dgGzbeF3xb9YMFcQLXpcXZf"
 ---
 
 ## Overview
