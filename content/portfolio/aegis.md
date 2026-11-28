@@ -48,4 +48,5 @@ Passwords stay sealed on the device. Sync and sharing add the second key. The va
 ## Where to Find It
 
 - **Open the vault in your browser:** [imcmurray.github.io/Aegis](https://imcmurray.github.io/Aegis/)
+- **More information:** [imcmurray.github.io/Aegis/welcome.html](https://imcmurray.github.io/Aegis/welcome.html)
 - **Source code:** [github.com/imcmurray/Aegis](https://github.com/imcmurray/Aegis)
