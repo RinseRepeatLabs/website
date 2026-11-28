@@ -9,6 +9,7 @@ weight: 8
 year: "2026"
 timeline: "Experimental (in development)"
 client: "Rinse Repeat Labs (in-house experiment)"
+image: "/images/staff-comms.png"
 ---
 
 ## Overview
